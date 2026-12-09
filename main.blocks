@@ -1,4 +1,4 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="J71)NUcNUSXUER-;[PMp" x="-1284" y="-5"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_show_leds" id="JJ6bYSkrg7rtU,o;TqG-"><field name="LEDS">`
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="LmhfOrqNZ8.k5R;E7[m8" x="-1453" y="-429"><statement name="HANDLER"><block type="device_show_leds" id="JJ6bYSkrg7rtU,o;TqG-"><field name="LEDS">`
         . . . . . 
         . . . . . 
         . . . . . 
@@ -346,12 +346,6 @@
         . # . . . 
         . # . . . 
         . . . . .
-        `</field><next><block type="device_show_leds" id=";-MaWnS(zr@pTv@gSbMS"><field name="LEDS">`
-        . . . . . 
-        . # . . . 
-        . # # . . 
-        . # . . . 
-        . . . . .
         `</field><next><block type="device_show_leds" id="6WXW%e:T(j27vr1IXIo9"><field name="LEDS">`
         . . . . . 
         . # # . . 
@@ -413,6 +407,18 @@
         . . . . # 
         . # # # .
         `</field><next><block type="device_show_leds" id="a$w4@A_I-@`ds02^S$(J"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="J71)NUcNUSXUER-;[PMp" x="-1123" y="-433"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_show_leds" id="(MgPUeYMe?LHAtY@E5bV"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="=:s%ePP2#5=NowWB9,`g"><field name="LEDS">`
         . . . . . 
         . . . . . 
         . . . . . 
@@ -522,11 +528,17 @@
         . . . . .
         `</field><next><block type="device_show_leds" id="CLXN):FlUXDy@KIT$?R1"><field name="LEDS">`
         . . . . . 
+        . # # # . 
+        # # . # # 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="az4SI(G#dF8cNZCJ;.Ic"><field name="LEDS">`
+        . . . . . 
         . . . . . 
         . . . . . 
         . . . . . 
         . . . . .
-        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="zDUaR0X|,J`N9j.ofnDr" x="-821" y="24"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="aD8E+AX#5hC;=eYEy!;@"><field name="LEDS">`
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="zDUaR0X|,J`N9j.ofnDr" x="-718" y="-450"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="aD8E+AX#5hC;=eYEy!;@"><field name="LEDS">`
         . . . . . 
         . # . # . 
         # # # # # 
@@ -540,9 +552,9 @@
         . . # . .
         `</field><next><block type="device_show_leds" id="Dd|zumD+,IX|x0KE42hU"><field name="LEDS">`
         . . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . . 
+        . . # # . 
+        . # . . . 
+        . . # # . 
         . . . . .
         `</field><next><block type="device_show_leds" id="r=P5}F2PtEtZ^RW?3nbB"><field name="LEDS">`
         . . . . . 
@@ -683,12 +695,18 @@
         # . # . # 
         . # # # .
         `</field><next><block type="device_show_leds" id="S}pc`C!xb@TVpQ^vbp,@"><field name="LEDS">`
+        . # # # . 
+        # . # . # 
+        # # # # # 
+        # . # . # 
+        . # # # .
+        `</field><next><block type="device_show_leds" id="z8%2@lo69[vu3v#s%z:8"><field name="LEDS">`
         . . . . . 
         . . . . . 
         . . . . . 
         . . . . . 
         . . . . .
-        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="q31d(`*qE9blXRC|8uG#" x="-447" y="24"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="lsuJ;2mB)*MvA59Mjf5/"><field name="LEDS">`
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="q31d(`*qE9blXRC|8uG#" x="-280" y="-462"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="lsuJ;2mB)*MvA59Mjf5/"><field name="LEDS">`
         . # # . . 
         . # . # . 
         . # # . . 
@@ -850,7 +868,7 @@
         . . . . . 
         . . . . . 
         . . . . .
-        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_gesture_event" id="aoHpya:k9U%PZmD.A0,3" x="-131" y="22"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_show_leds" id="~R3Xh[_3UV0.,TX6OysW"><field name="LEDS">`
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_gesture_event" id="aoHpya:k9U%PZmD.A0,3" x="84" y="-440"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="device_show_leds" id="~R3Xh[_3UV0.,TX6OysW"><field name="LEDS">`
         # . . . . 
         . . # . # 
         # . . . . 
@@ -952,4 +970,4 @@
         . . . . . 
         . . . . . 
         . . . . .
-        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="music_playable_play" id="g}R_RO,`SyMkK7;m16^." disabled-reasons="pxt_automatic_disabled" x="-890" y="6248"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="7F2R*OM6:~IQ9H)8mCnH" disabled-reasons="pxt_automatic_disabled"><value name="melody"><shadow type="melody_editor" id="mP{?)RJ[5pJvX%j%3_3y" disabled-reasons="pxt_automatic_disabled"><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="?/kvcMLhHLC;3`LSD}2k" disabled-reasons="pxt_automatic_disabled"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value></block><block type="device_print_message" id="]cH.gpg[w_r_w}E$f):d" disabled-reasons="pxt_automatic_disabled" x="-995" y="6633"><value name="text"><shadow type="text" id="X9ZMai_U8}.C!_wryQ#k" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">a.</field></shadow></value></block></xml>
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="music_playable_play" id="%YtdpFDA!Qyon:+$A2k/" disabled-reasons="pxt_automatic_disabled" x="-759" y="6292"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="!y.$khd3(VSBC59)M#D3" disabled-reasons="pxt_automatic_disabled"><value name="melody"><shadow type="melody_editor" id="$NIv%=:%dxLC?)n,[5(%" disabled-reasons="pxt_automatic_disabled"><field name="melody">"D E D - E D D E "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id=":0z{W8Fhat_oL/~cB`C$" disabled-reasons="pxt_automatic_disabled"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value><next><block type="music_playable_play" id="gNnOzJIBnSV0!n~AXB?A" disabled-reasons="pxt_automatic_disabled"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="bn[RPa5gkxipMeRaKJ!/" disabled-reasons="pxt_automatic_disabled"><value name="melody"><shadow type="melody_editor" id="rw914Hd=BG|)]Br]tzA9" disabled-reasons="pxt_automatic_disabled"><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="}jGHNb]pHBrn4zkgi}=J" disabled-reasons="pxt_automatic_disabled"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value></block></next></block></xml>
